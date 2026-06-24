@@ -2,9 +2,11 @@
 
 <h1>Hi, I'm Mohit 👋</h1>
 
+<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExY3Zya2FwYTJ3dWQ2dmRsYXhpN2t3Znl4MnJ6bGZkcGNnMTMybWVkYyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/H03PuVdwREB21ANkLX/giphy.gif" width="180" />
+
 <p>
-I build things, solve problems, and share the process.<br/>
-Learning in public as <b>MohitXCode</b>.
+Full Stack Web Developer building real-world projects and exploring new technologies.<br/>
+I enjoy creating applications, solving problems, and sharing my journey as <b>MohitXCode</b>.
 </p>
 
 <a href="https://mohitxcode.space/">
