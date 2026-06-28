@@ -5,7 +5,7 @@
 <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExY3Zya2FwYTJ3dWQ2dmRsYXhpN2t3Znl4MnJ6bGZkcGNnMTMybWVkYyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/H03PuVdwREB21ANkLX/giphy.gif" width="180" />
 
 <p>
-Full Stack Web Developer building real-world projects and exploring new technologies.<br/>
+Full Stack Developer building real-world projects and exploring new technologies.<br/>
 I enjoy creating applications, solving problems, and sharing my journey as <b>MohitXCode</b>.
 </p>
 
