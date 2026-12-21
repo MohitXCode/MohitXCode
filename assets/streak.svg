@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="200" viewBox="0 0 1000 200">
+<title>930 contributions · Current streak 3 days · Longest streak 26 days</title>
+<style>
+@media (prefers-reduced-motion:no-preference) {
+  .arc {animation:draw 1.6s ease-out}
+  @keyframes draw {from {stroke-dasharray:0 1} to {stroke-dasharray:1 1}}
+}
+</style>
+<rect width="1000" height="200" rx="22" fill="#f6f4eb"/>
+<path d="M333 40V160 M667 40V160" stroke="#c6d3c2" stroke-width="1.5"/>
+<path class="arc" d="M453 84 A47 47 0 0 1 547 84" pathLength="1" fill="none" stroke="#ce714b" stroke-width="4" stroke-linecap="round"/>
+<path d="M445 91H555" stroke="#779989" stroke-width="3" stroke-linecap="round"/>
+<g font-family="Arial, sans-serif" text-anchor="middle">
+<text x="167" y="82" font-size="48" font-weight="bold" fill="#193b34">930</text>
+<text x="167" y="128" font-size="24" font-weight="bold" fill="#193b34">Total contributions</text>
+<text x="167" y="161" font-size="19" fill="#365f54">Since Nov 2023</text>
+<text x="500" y="82" font-size="48" font-weight="bold" fill="#193b34">3</text>
+<text x="500" y="128" font-size="24" font-weight="bold" fill="#994529">Current streak</text>
+<text x="500" y="161" font-size="19" fill="#365f54">Dec 19 – Dec 21, 2026</text>
+<text x="833" y="82" font-size="48" font-weight="bold" fill="#193b34">26</text>
+<text x="833" y="128" font-size="24" font-weight="bold" fill="#193b34">Longest streak</text>
+<text x="833" y="161" font-size="19" fill="#365f54">May 17 – Jun 11, 2025</text>
+</g></svg>
