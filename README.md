@@ -19,13 +19,12 @@ I learn by building web apps and desktop tools, then share what I learn through 
   <img src="./assets/stack/stack.svg" alt="Languages — TypeScript, Rust, C#, Python, JavaScript, SQL. Frameworks — React, Next.js, Tauri, .NET, WPF, Tailwind CSS. Tools and data — Git, GitHub Actions, Vite, Supabase, SQLite, pnpm." />
 </picture>
 
-**Selected work**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/mxc-dark.svg" />
+  <img src="./assets/mxc.svg" width="564" alt="MXC OS animated preview — check off tasks in Dewdrop, play music in Moxi and practice typing code in KairoKey." />
+</picture>
 
-<p>
-  <a href="https://github.com/MohitXCode/Dewdrop"><picture><source media="(max-width: 640px)" srcset="./assets/work/dewdrop-small.svg" /><img src="./assets/work/dewdrop.svg" alt="Dewdrop — Local-first tasks and a focus timer (Rust · React)" /></picture></a>
-  <a href="https://github.com/MohitXCode/moxi"><picture><source media="(max-width: 640px)" srcset="./assets/work/moxi-small.svg" /><img src="./assets/work/moxi.svg" alt="Moxi — Media controls and clipboard history (C# · .NET)" /></picture></a>
-  <a href="https://github.com/MohitXCode/KairoKey"><picture><source media="(max-width: 640px)" srcset="./assets/work/kairokey-small.svg" /><img src="./assets/work/kairokey.svg" alt="KairoKey — Typing practice with per-key timing (TypeScript)" /></picture></a>
-</p>
+[**Dewdrop** ↗](https://github.com/MohitXCode/Dewdrop)  ·  [**Moxi** ↗](https://github.com/MohitXCode/moxi)  ·  [**KairoKey** ↗](https://github.com/MohitXCode/KairoKey)
 
 <p>
   <img src="./assets/streak.svg" width="640" alt="Total GitHub contributions, current streak and longest streak" /><br/>

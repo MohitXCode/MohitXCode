@@ -1,0 +1,225 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="564" height="238" viewBox="0 0 564 238">
+<title>MXC OS — Dewdrop, Moxi and KairoKey</title>
+<style>
+@media (prefers-reduced-motion:no-preference){
+@keyframes first{0%,27%,100%{opacity:1;transform:none}30%,95%{opacity:0;transform:translateY(6px) scale(.97)}}
+@keyframes second{0%,29%,63%,100%{opacity:0;transform:scale(.65,.18)}33%,60%{opacity:1;transform:none}}
+@keyframes third{0%,62%,97%,100%{opacity:0;transform:translateY(7px) scale(.96)}65%,94%{opacity:1;transform:none}}
+.a,.b,.c,.done,.before,.line,.pointer,.play,.pause,.seek,.typing,.caret,.key,.progress,.click{animation:18s cubic-bezier(.35,0,.2,1) infinite}
+.a,.b,.c{transform-origin:355px 134px}
+.a{animation-name:first}
+.b{animation-name:second;transform-origin:355px 32px}
+.c{animation-name:third}
+.nav{transform-origin:center;transform-box:fill-box}
+@keyframes move{
+0%,3%,98%,100%{transform:translate(119px,91px)}
+10%,13%{transform:translate(208px,151px)}
+18%,22%{transform:translate(352px,173px)}
+29%,33%{transform:translate(116px,137px)}
+40%,43%{transform:translate(354px,160px)}
+48%,55%{transform:translate(445px,177px)}
+62%,67%{transform:translate(119px,183px)}
+72%,88%{transform:translate(474px,177px)}
+94%{transform:translate(172px,97px)}}
+.pointer{animation-name:move}
+@keyframes click{0%,10%,13%,28%,31%,40%,43%,61%,64%,97%,100%{transform:scale(1)}11%,29%,41%,62%,98%{transform:scale(.74)}}
+.click{animation-name:click}
+@keyframes done{0%,11%,31%,100%{opacity:0}13%,30%{opacity:1}}
+@keyframes before{0%,11%,31%,100%{opacity:1}13%,30%{opacity:0}}
+.done{animation-name:done}.before{animation-name:before}
+@keyframes cross{0%,12%,32%,100%{transform:scaleX(0)}17%,31%{transform:scaleX(1)}}
+.line{transform-origin:225px 147px;animation-name:cross}
+@keyframes fill{0%,11%,33%,100%{transform:scaleX(.333)}16%,31%{transform:scaleX(.667)}}
+.progress{transform-origin:388px 88px;animation-name:fill}
+@keyframes play{0%,41%,65%,100%{opacity:1}42%,63%{opacity:0}}
+@keyframes pause{0%,41%,65%,100%{opacity:0}42%,63%{opacity:1}}
+.play{animation-name:play}.pause{animation-name:pause}
+@keyframes seek{0%,41%,67%,100%{transform:scaleX(.22)}63%{transform:scaleX(.68)}}
+.seek{animation-name:seek;animation-timing-function:linear;transform-origin:229px 123px}
+@keyframes beat{50%{transform:scaleY(.23)}}
+.wave{animation:beat .95s ease-in-out infinite}
+@keyframes type{0%,69%{transform:scaleX(0)}89%,100%{transform:scaleX(1)}}
+@keyframes caret{0%,69%{transform:none}89%,100%{transform:translateX(216px)}}
+.typing{animation:type 18s steps(18,end) infinite;transform-origin:224px 125px}
+.caret{animation:caret 18s steps(18,end) infinite}
+@keyframes keys{0%,69%{transform:scaleX(0)}89%,100%{transform:scaleX(1)}}
+.key{transform-origin:199px 184px;animation:keys 18s steps(18,end) infinite}
+}
+</style>
+<defs>
+<clipPath id="screen"><rect width="564" height="238" rx="13"/></clipPath>
+<pattern id="grid" width="13" height="13" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r=".75" fill="#b4b9c2" opacity=".2"/></pattern>
+<filter id="shadow" x="-30%" y="-40%" width="160%" height="190%"><feDropShadow dx="0" dy="5" stdDeviation="6" flood-opacity=".09"/><feDropShadow dx="0" dy="1" stdDeviation="1" flood-opacity=".08"/></filter>
+<linearGradient id="album" x2="1" y2="1"><stop stop-color="#ffca9d"/><stop offset=".55" stop-color="#c084fc"/><stop offset="1" stop-color="#4338ca"/></linearGradient>
+<clipPath id="timing"><rect class="key" x="199" y="180" width="216" height="28"/></clipPath>
+<clipPath id="typed"><rect class="typing" x="224" y="100" width="216" height="42"/></clipPath>
+</defs>
+<g clip-path="url(#screen)" font-family="Inter, Arial, sans-serif" font-size="14" fill="#f5f5f5">
+<rect width="564" height="238" fill="#0e1117"/><rect width="564" height="238" fill="url(#grid)"/>
+<path d="M-5 194C144 310 399 85 570 150" fill="none" stroke="#79aaff" opacity=".11"/>
+<path d="M-5 198C144 311 399 95 570 158" fill="none" stroke="#79aaff" opacity=".11"/>
+<path d="M-5 202C144 312 399 105 570 166" fill="none" stroke="#79aaff" opacity=".11"/>
+<path d="M-5 206C144 313 399 115 570 174" fill="none" stroke="#79aaff" opacity=".11"/>
+<path d="M-5 210C144 314 399 125 570 182" fill="none" stroke="#79aaff" opacity=".11"/>
+<path d="M-5 214C144 315 399 135 570 190" fill="none" stroke="#79aaff" opacity=".11"/>
+<path d="M-5 218C144 316 399 145 570 198" fill="none" stroke="#79aaff" opacity=".11"/>
+<path d="M-5 222C144 317 399 155 570 206" fill="none" stroke="#79aaff" opacity=".11"/>
+<path d="M-5 226C144 318 399 165 570 214" fill="none" stroke="#79aaff" opacity=".11"/>
+<path d="M-5 230C144 319 399 175 570 222" fill="none" stroke="#79aaff" opacity=".11"/>
+<path d="M-5 234C144 320 399 185 570 230" fill="none" stroke="#79aaff" opacity=".11"/>
+<path d="M-5 238C144 321 399 195 570 238" fill="none" stroke="#79aaff" opacity=".11"/>
+<path d="M-5 242C144 322 399 205 570 246" fill="none" stroke="#79aaff" opacity=".11"/>
+<path d="M-5 246C144 323 399 215 570 254" fill="none" stroke="#79aaff" opacity=".11"/>
+<rect x="0" y="0" width="564" height="32" rx="0" fill="#17191e" stroke="#353941" />
+<path d="M14 13l9-5 9 5-9 5zM14 18l9 5 9-5" fill="#79aaff" stroke="#79aaff" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="41" y="21" font-size="14" font-weight="600" fill="#f5f5f5" >MXC OS</text>
+<text x="113" y="21" font-size="13" font-weight="400" fill="#b4b9c2" >/</text>
+<text x="128" y="21" font-size="13" font-weight="400" fill="#b4b9c2" >Projects</text>
+<path d="M432 13q8-7 16 0m-13 3q5-5 10 0m-7 3q2-2 4 0" stroke="#f5f5f5" stroke-width="1.7" fill="none" stroke-linecap="round"/>
+<rect x="457" y="11" width="19" height="10" rx="2" fill="none" stroke="#f5f5f5" />
+<rect x="459" y="13" width="13" height="6" rx="1" fill="#f5f5f5" stroke="none" />
+<rect x="477" y="14" width="1.6" height="4" rx="1" fill="#f5f5f5" stroke="none" />
+<text x="491" y="21" font-size="12" font-weight="500" fill="#f5f5f5" >10:42 AM</text>
+<rect x="14" y="61" width="142" height="148" rx="14" fill="#17191e" stroke="#353941" />
+<g class="a nav" opacity="1">
+<rect x="21" y="69" width="128" height="40" rx="9" fill="#1b3052" stroke="none" />
+<rect x="22" y="82" width="3" height="14" rx="1.5" fill="#79aaff" stroke="none" />
+</g>
+<g transform="translate(31 75)"  color="#15803d">
+<rect width="28" height="28" rx="8" fill="#f0fdf4"/>
+<path fill="currentColor" d="M14 3Q5 13 6 18a8.2 8.2 0 0 0 16 0Q23 13 14 3"/>
+<path class="tick" d="M10 16l3 3 5-6" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/></g>
+
+<text x="65" y="94" font-size="14" font-weight="500" fill="#f5f5f5" >Dewdrop</text>
+<g class="b nav" opacity="0">
+<rect x="21" y="115" width="128" height="40" rx="9" fill="#1b3052" stroke="none" />
+<rect x="22" y="128" width="3" height="14" rx="1.5" fill="#79aaff" stroke="none" />
+</g>
+<g transform="translate(31 121)"  color="#6d28d9">
+<rect width="28" height="28" rx="8" fill="#f5f3ff"/>
+<g transform="translate(14 14)" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path class="bar" style="animation-delay:-0.0s" d="M-8 -3v6"/><path class="bar" style="animation-delay:-0.33s" d="M-4 -6v12"/><path class="bar" style="animation-delay:-0.66s" d="M0 -9v18"/><path class="bar" style="animation-delay:-0.99s" d="M4 -5v10"/><path class="bar" style="animation-delay:-1.32s" d="M8 -3v6"/></g></g>
+
+<text x="65" y="140" font-size="14" font-weight="500" fill="#f5f5f5" >Moxi</text>
+<g class="c nav" opacity="0">
+<rect x="21" y="161" width="128" height="40" rx="9" fill="#1b3052" stroke="none" />
+<rect x="22" y="174" width="3" height="14" rx="1.5" fill="#79aaff" stroke="none" />
+</g>
+<g transform="translate(31 167)"  color="#2563eb">
+<rect width="28" height="28" rx="8" fill="#eff6ff"/>
+<rect x="4" y="7" width="20" height="15" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/>
+<path stroke="currentColor" stroke-width="2" d="M7 11h2m2 0h2m2 0h2m2 0h2M7 14.5h2m2 0h2m2 0h2m2 0h2"/>
+<path class="tap" stroke="currentColor" stroke-linecap="round" stroke-width="2" d="M10 18h8"/></g>
+
+<text x="65" y="186" font-size="14" font-weight="500" fill="#f5f5f5" >KairoKey</text>
+<g class="a" opacity="1">
+<rect x="181" y="51" width="350" height="167" rx="13" fill="#17191e" stroke="#353941" filter="url(#shadow)"/>
+<text x="201" y="79" font-size="16" font-weight="600" fill="#f5f5f5" >Today</text>
+<circle cx="478" cy="73" r="3.4" fill="#b4b9c2" opacity=".48"/>
+<circle cx="490" cy="73" r="3.4" fill="#b4b9c2" opacity=".48"/>
+<circle cx="502" cy="73" r="3.4" fill="#b4b9c2" opacity=".48"/>
+<rect x="388" y="85" width="116" height="5" rx="2.5" fill="#232831" stroke="none" />
+<rect x="388" y="85" width="116" height="5" rx="2.5" fill="#16a34a" stroke="none" class="progress"/>
+<rect x="199" y="105" width="17" height="17" rx="5" fill="#232831" stroke="#353941" />
+<text x="226" y="119" font-size="14" font-weight="400" fill="#f5f5f5" >Review changes</text>
+<rect x="199" y="105" width="17" height="17" rx="5" fill="#15803d" stroke="none" />
+<path d="M203 114l3 3 6-7" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="fixed" d="M225 114h109" stroke="#b4b9c2" stroke-width="1.4"/>
+<rect x="199" y="138" width="17" height="17" rx="5" fill="#232831" stroke="#353941" />
+<text x="226" y="152" font-size="14" font-weight="400" fill="#f5f5f5" >Run tests</text>
+<g class="done">
+<rect x="199" y="138" width="17" height="17" rx="5" fill="#15803d" stroke="none" />
+<path d="M203 147l3 3 6-7" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<path class="line" d="M225 147h62" stroke="#b4b9c2" stroke-width="1.4"/>
+<rect x="199" y="171" width="17" height="17" rx="5" fill="#232831" stroke="#353941" />
+<text x="226" y="185" font-size="14" font-weight="400" fill="#f5f5f5" >Publish release</text>
+<text x="505" y="119" font-size="12" font-weight="400" fill="#b4b9c2" text-anchor="end">Done</text>
+<text x="505" y="152" font-size="12" font-weight="400" fill="#b4b9c2" text-anchor="end" class="done">Done</text>
+<rect x="450" y="168" width="58" height="24" rx="12" fill="#1b3052" stroke="none" />
+<text x="461" y="184" font-size="13" font-weight="500" fill="#79aaff" >Today</text>
+</g>
+<g class="b" opacity="0">
+<path filter="url(#shadow)" d="M181 32H529Q504 32 504 54V159Q504 196 467 196H243Q206 196 206 159V54Q206 32 181 32" fill="#0a0a0a"/>
+<rect x="228" y="52" width="54" height="54" rx="9" fill="url(#album)" stroke="none" />
+<circle cx="255" cy="79" r="17" fill="#15151c"/><circle cx="255" cy="79" r="6" fill="#ffca9d"/>
+<text x="295" y="74" font-size="16" font-weight="600" fill="white" >Deep Work</text>
+<text x="295" y="95" font-size="13" font-weight="400" fill="#c8c8c8" >Focus mix</text>
+<g transform="translate(448 80)" stroke="#c4b5fd" stroke-linecap="round" stroke-width="3.4">
+<path class="wave" style="animation-delay:-0.0s" d="M0 -4v8"/>
+<path class="wave" style="animation-delay:-0.21s" d="M6 -9v18"/>
+<path class="wave" style="animation-delay:-0.42s" d="M12 -14v28"/>
+<path class="wave" style="animation-delay:-0.63s" d="M18 -8v16"/>
+<path class="wave" style="animation-delay:-0.84s" d="M24 -11v22"/>
+<path class="wave" style="animation-delay:-1.05s" d="M30 -5v10"/>
+</g>
+<rect x="229" y="121" width="252" height="4" rx="2" fill="#404040" stroke="none" />
+<rect x="229" y="121" width="252" height="4" rx="2" fill="#c4b5fd" stroke="none" class="seek"/>
+<g fill="white"><path d="M293 151h3v17h-3zM296 159l13-8v17zM401 151l13 8-13 9zM414 151h3v17h-3z"/>
+<circle cx="355" cy="159" r="19"/></g>
+<path fill="#0a0a0a" class="play" d="M350 150l14 9-14 9z"/>
+<path fill="#0a0a0a" class="pause" opacity="0" d="M349 151h4v16h-4zM357 151h4v16h-4z"/></g>
+<g class="c" opacity="0">
+<rect x="181" y="51" width="350" height="167" rx="13" fill="#17191e" stroke="#353941" filter="url(#shadow)"/>
+<text x="201" y="79" font-size="16" font-weight="600" fill="#f5f5f5" >Typing practice</text>
+<circle cx="478" cy="73" r="3.4" fill="#b4b9c2" opacity=".48"/>
+<circle cx="490" cy="73" r="3.4" fill="#b4b9c2" opacity=".48"/>
+<circle cx="502" cy="73" r="3.4" fill="#b4b9c2" opacity=".48"/>
+<rect x="198" y="94" width="316" height="52" rx="8" fill="#232831" stroke="none" />
+<g fill="#b4b9c2"  font-family="Consolas, monospace" font-size="19">
+<text x="224" y="126">c</text>
+<text x="236" y="126">o</text>
+<text x="248" y="126">n</text>
+<text x="260" y="126">s</text>
+<text x="272" y="126">t</text>
+<text x="296" y="126">r</text>
+<text x="308" y="126">e</text>
+<text x="320" y="126">a</text>
+<text x="332" y="126">d</text>
+<text x="344" y="126">y</text>
+<text x="368" y="126">=</text>
+<text x="392" y="126">1</text>
+<text x="404" y="126">+</text>
+<text x="416" y="126">1</text>
+<text x="428" y="126">;</text>
+</g>
+<g fill="#79aaff" clip-path="url(#typed)" font-family="Consolas, monospace" font-size="19">
+<text x="224" y="126">c</text>
+<text x="236" y="126">o</text>
+<text x="248" y="126">n</text>
+<text x="260" y="126">s</text>
+<text x="272" y="126">t</text>
+<text x="296" y="126">r</text>
+<text x="308" y="126">e</text>
+<text x="320" y="126">a</text>
+<text x="332" y="126">d</text>
+<text x="344" y="126">y</text>
+<text x="368" y="126">=</text>
+<text x="392" y="126">1</text>
+<text x="404" y="126">+</text>
+<text x="416" y="126">1</text>
+<text x="428" y="126">;</text>
+</g>
+<rect x="224" y="107" width="2" height="24" rx="1" fill="#79aaff" stroke="none" class="caret"/>
+<text x="200" y="174" font-size="13" font-weight="400" fill="#b4b9c2" >Per-key timing</text>
+<g clip-path="url(#timing)" stroke="#79aaff" stroke-width="5" stroke-linecap="round">
+<path d="M203 201v-9"/>
+<path d="M215 201v-4"/>
+<path d="M227 201v-14"/>
+<path d="M239 201v-10"/>
+<path d="M251 201v-5"/>
+<path d="M263 201v-18"/>
+<path d="M275 201v-7"/>
+<path d="M287 201v-10"/>
+<path d="M299 201v-6"/>
+<path d="M311 201v-12"/>
+<path d="M323 201v-8"/>
+<path d="M335 201v-4"/>
+<path d="M347 201v-13"/>
+<path d="M359 201v-7"/>
+<path d="M371 201v-9"/>
+<path d="M383 201v-14"/>
+<path d="M395 201v-5"/>
+<path d="M407 201v-10"/>
+</g></g>
+<g class="pointer" transform="translate(119 91)"><path class="click" d="M0 0L2 21L7 16L11 24L15 22L11 14L19 13Z" stroke="white" stroke-width="1.6" stroke-linejoin="round" fill="#0a0a0a"/></g>
+</g><rect x=".5" y=".5" width="563" height="237" rx="12.5" fill="none" stroke="#353941"/></svg>
