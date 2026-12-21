@@ -11,7 +11,7 @@
 I learn by building web apps and desktop tools, then share what I learn through open source. I care about privacy, fast interfaces, and writing code other people can pick up and use.
 
 <!-- building:start -->
-<p><img src="./assets/pulse.svg" width="16" height="16" alt="" align="absmiddle" /> <strong>Currently building</strong> · <a href="https://github.com/MohitXCode/Dewdrop">Dewdrop</a> · <a href="https://github.com/MohitXCode/Dewdrop/commit/b1f31ec9d4ac63dd779e771c860fb838164304a0" title="2026-12-21T15:43:29Z">Add Focus, Time, and Insights demo tabs and…</a> · today</p>
+<p><img src="./assets/pulse.svg" width="16" height="16" alt="" align="absmiddle" /> <strong>Currently building</strong> · <a href="https://github.com/MohitXCode/Dewdrop">Dewdrop</a> · <a href="https://github.com/MohitXCode/Dewdrop/commit/b1f31ec9d4ac63dd779e771c860fb838164304a0" title="2026-12-21T15:43:29Z">Add Focus, Time, and Insights demo tabs</a> · today</p>
 <!-- building:end -->
 
 <picture>

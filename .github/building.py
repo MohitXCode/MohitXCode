@@ -45,7 +45,8 @@ def update():
     label = "Currently building" if age < 14 else "Latest project update"
     title = title[:1].upper() + title[1:]
     if len(title) > 50:
-        title = title[:49].rsplit(" ", 1)[0].rstrip(",. ") + "…"
+        first = title.rsplit(" and ", 1)[0]
+        title = first if 32 <= len(first) <= 50 else title[:49].rsplit(" ", 1)[0].rstrip(",. ") + "…"
     url = f"https://github.com/{OWNER}/{name}"
     # Encode markup before inserting an external commit subject into the README.
     safe_title = re.sub(r"[*_`~\[\]\\]", lambda m: f"&#{ord(m[0])};", escape(title))
