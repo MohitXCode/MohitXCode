@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+<title>DEV</title>
+<style>
+@media (prefers-reduced-motion:no-preference) {
+  @keyframes lift {0%,16%,100% {transform:translateY(0)} 8% {transform:translateY(-2.5px)}}
+  @keyframes widen {0%,16%,100% {transform:scaleX(1)} 8% {transform:scaleX(1.8)}}
+  .mark {animation:lift 6s 1.05s ease-in-out infinite}
+  .accent {transform-origin:24px 41px;animation:widen 6s 1.05s ease-in-out infinite}
+}
+</style>
+<rect width="48" height="48" rx="14" fill="#f6f4eb"/>
+<g class="mark" stroke="#193b34" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+  <path d="M9 16h3q4 0 4 4v6q0 4-4 4H9zM26 16h-5v14h5m-5-7h4m5-7 4 14 4-14" stroke-width="2.6"/>
+</g>
+<path class="accent" d="M20 41h8" stroke="#ce714b" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

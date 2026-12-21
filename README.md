@@ -25,4 +25,10 @@ I build local-first Windows apps. I like figuring out how much I can fit into a 
 
 ---
 
-[Portfolio](https://mohitxcode.space/)  ·  [LinkedIn](https://www.linkedin.com/in/mohitxcode/)  ·  [X](https://x.com/_MohitXCode_)  ·  [DEV](https://dev.to/mohitxcode)  ·  [LeetCode](https://leetcode.com/u/mohitxcode/)
+<p align="center">
+  <a href="https://mohitxcode.space/"><img src="./assets/social/portfolio.svg" width="44" height="44" alt="Portfolio" title="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/mohitxcode/"><img src="./assets/social/linkedin.svg" width="44" height="44" alt="LinkedIn" title="LinkedIn" /></a>
+  <a href="https://x.com/_MohitXCode_"><img src="./assets/social/x.svg" width="44" height="44" alt="X" title="X" /></a>
+  <a href="https://dev.to/mohitxcode"><img src="./assets/social/dev.svg" width="44" height="44" alt="DEV" title="DEV" /></a>
+  <a href="https://leetcode.com/u/mohitxcode/"><img src="./assets/social/leetcode.svg" width="44" height="44" alt="LeetCode" title="LeetCode" /></a>
+</p>
