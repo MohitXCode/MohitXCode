@@ -23,7 +23,7 @@ Hover at the top of the screen to skip a track, find something you copied, or dr
 </p>
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/365f54/MohitXCode" width="663" alt="Daily GitHub contributions over the past year" />
+  <img src="./assets/activity.svg" width="100%" alt="Line graph of daily GitHub contributions over the last 30 days" />
 </p>
 
 ---
