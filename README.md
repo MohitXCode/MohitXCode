@@ -19,9 +19,11 @@ I learn by building web apps and desktop tools, then share what I learn through 
   <img src="./assets/stack/stack.svg" alt="Languages — TypeScript, Rust, C#, Python, JavaScript, SQL. Frameworks — React, Next.js, Tauri, .NET, WPF, Tailwind CSS. Tools and data — Git, GitHub Actions, Vite, Supabase, SQLite, pnpm." />
 </picture>
 
-<a href="https://mohitxcode.github.io/MohitXCode/" title="Launch MXC OS"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/mxc-dark.svg" /><img src="./assets/mxc.svg" width="564" alt="Launch MXC OS in your browser — check off tasks in Dewdrop, play music in Moxi and practice typing code in KairoKey." /></picture></a>
+**Selected work**
 
-[**Launch MXC OS ↗**](https://mohitxcode.github.io/MohitXCode/)  ·  [**Dewdrop** ↗](https://github.com/MohitXCode/Dewdrop)  ·  [**Moxi** ↗](https://github.com/MohitXCode/moxi)  ·  [**KairoKey** ↗](https://github.com/MohitXCode/KairoKey)
+- [Dewdrop](https://github.com/MohitXCode/Dewdrop) — Local-first task list and focus timer
+- [Moxi](https://github.com/MohitXCode/moxi) — Desktop media controls and clipboard history
+- [KairoKey](https://github.com/MohitXCode/KairoKey) — Typing practice with per-key feedback
 
 <p>
   <img src="./assets/streak.svg" width="640" alt="Total GitHub contributions, current streak and longest streak" /><br/>
