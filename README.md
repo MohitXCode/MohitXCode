@@ -10,15 +10,18 @@
 
 I learn by building web apps and desktop tools, then share what I learn through open source. I care about privacy, fast interfaces, and writing code other people can pick up and use.
 
-**Languages**  TypeScript · Rust · C# · Python · JavaScript · SQL
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/stack/small.svg" />
+  <img src="./assets/stack/stack.svg" alt="Languages — TypeScript, Rust, C#, Python, JavaScript, SQL. Frameworks — React, Next.js, Tauri, .NET, WPF, Tailwind CSS. Tools and data — Git, GitHub Actions, Vite, Supabase, SQLite, pnpm." />
+</picture>
 
 **Selected work**
 
-**[KairoKey](https://github.com/MohitXCode/KairoKey)**  A typing trainer that shows [which keys slow you down](https://github.com/MohitXCode/KairoKey/blob/master/lib/typing/keystroke-engine.ts).  `Next.js` `Supabase`
+**[KairoKey](https://github.com/MohitXCode/KairoKey)**  A typing trainer that shows [which keys slow you down](https://github.com/MohitXCode/KairoKey/blob/master/lib/typing/keystroke-engine.ts).
 
-**[Dewdrop](https://github.com/MohitXCode/Dewdrop)**  Local tasks and a [focus timer](https://github.com/MohitXCode/Dewdrop/blob/main/docs/focus-mode.md) that keeps running as you switch views.  `Tauri` `React` `SQLite`
+**[Dewdrop](https://github.com/MohitXCode/Dewdrop)**  Local tasks and a [focus timer](https://github.com/MohitXCode/Dewdrop/blob/main/docs/focus-mode.md) that keeps running as you switch views.
 
-**[Moxi](https://github.com/MohitXCode/moxi)**  Media controls and [opt-in clipboard history](https://github.com/MohitXCode/moxi/blob/main/tests/Moxi.UnitTests/ClipboardHistoryTests.cs) kept in memory.  `.NET` `WPF`
+**[Moxi](https://github.com/MohitXCode/moxi)**  Media controls and [opt-in clipboard history](https://github.com/MohitXCode/moxi/blob/main/tests/Moxi.UnitTests/ClipboardHistoryTests.cs) kept in memory.
 
 <p>
   <img src="./assets/streak.svg" width="640" alt="Total GitHub contributions, current streak and longest streak" /><br/>
