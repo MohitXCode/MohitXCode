@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="266" viewBox="0 0 490 266">
+<title>Moxi — Dynamic notch for Windows</title>
+<style>
+@keyframes play {
+  0%,100% {transform:scaleY(.38)}
+  50% {transform:scaleY(1)}
+}
+@media (prefers-reduced-motion:no-preference) {
+  .wave path {transform-origin:0 155px;animation:play 1.2s ease-in-out infinite}
+}
+</style>
+<rect width="490" height="266" rx="22" fill="#f6f4eb"/>
+<g transform="translate(29 23) scale(0.33)" fill="none">
+  <rect x="8" y="8" width="112" height="112" rx="28" fill="#14161A"/>
+  <path d="M28 42h72v6c0 13.255-10.745 24-24 24H52C38.745 72 28 61.255 28 48v-6z" fill="#F4F6FA"/>
+  <rect x="52" y="54" width="24" height="6" rx="3" fill="#14161A"/>
+</g>
+<g font-family="Arial, sans-serif">
+<text x="83" y="56" font-weight="bold" font-size="33" fill="#193b34">Moxi</text>
+<path d="M438 54l19-19m-17 0h17v17" stroke="#365f54" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="32" y="92" font-size="23" fill="#365f54">Dynamic notch for Windows</text>
+<path fill="#193b34" d="M63 120H427Q404 120 404 143V158Q404 190 372 190H118Q86 190 86 158V143Q86 120 63 120"/>
+<circle cx="130" cy="155" r="22" fill="#ce714b"/>
+<path d="M108 155Q120 147 132 156T152 155A22 22 0 0 1 108 155" fill="#c6d3c2"/>
+<path fill="#f6f4eb" d="M180 146h3v18h-3zM183 155l14-9v18zM219 143h7v24h-7zM232 143h7v24h-7zM260 146l14 9-14 9zM274 146h3v18h-3z"/>
+<g class="wave" stroke="#c6d3c2" stroke-width="5" stroke-linecap="round"><path d="M304 148v14" style="animation-delay:-0.00s"/><path d="M314 141v28" style="animation-delay:-0.31s"/><path d="M324 135v40" style="animation-delay:-0.62s"/><path d="M334 145v20" style="animation-delay:-0.93s"/><path d="M344 139v32" style="animation-delay:-1.24s"/><path d="M354 147v16" style="animation-delay:-1.55s"/><path d="M364 142v26" style="animation-delay:-1.86s"/></g>
+<text x="245" y="236" text-anchor="middle" font-size="21" fill="#365f54" xml:space="preserve">C#   ·   .NET   ·   WPF   ·   Win32</text>
+</g></svg>

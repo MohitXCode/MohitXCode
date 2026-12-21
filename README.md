@@ -4,17 +4,14 @@ I build local-first Windows apps. I like figuring out how much I can fit into a 
 
 ### Selected work
 
-<img src="https://raw.githubusercontent.com/MohitXCode/Dewdrop/main/assets/brand/logo.svg" width="24" align="absmiddle" alt="" /> **[Dewdrop](https://github.com/MohitXCode/Dewdrop)** · Desktop task widget
+<p align="center">
+  <a href="https://github.com/MohitXCode/Dewdrop"><img src="./assets/dewdrop.svg" width="49%" alt="Dewdrop — local-first Windows task widget built with Tauri, Rust, React and SQLite" /></a>
+  <a href="https://github.com/MohitXCode/moxi"><img src="./assets/moxi.svg" width="49%" alt="Moxi — dynamic Windows notch with media controls, built with C#, .NET, WPF and Win32" /></a>
+</p>
 
-Press <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>A</kbd> in any app, type a task like “Review PR tomorrow at 9am” and get back to work. Dewdrop parses the date and stores your tasks locally.
-
-`Tauri` `Rust` `React` `SQLite`  ·  [Try the beta ↗](https://mohitxcode.github.io/Dewdrop/)
-
-<img src="https://raw.githubusercontent.com/MohitXCode/moxi/main/assets/branding/moxi-mark.svg" width="24" align="absmiddle" alt="" /> **[Moxi](https://github.com/MohitXCode/moxi)** · Dynamic notch for Windows
-
-Hover at the top of the screen to skip a track, find something you copied, or drop files on a temporary shelf. The notch folds away when you’re done.
-
-`C#` `.NET` `WPF` `Win32`  ·  [Roadmap ↗](https://github.com/MohitXCode/moxi/blob/main/ROADMAP.md)
+<p align="center">
+  <a href="https://mohitxcode.github.io/Dewdrop/">Try Dewdrop beta ↗</a>  ·  <a href="https://github.com/MohitXCode/moxi/blob/main/ROADMAP.md">Moxi roadmap ↗</a>
+</p>
 
 ### GitHub activity
 

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="266" viewBox="0 0 490 266">
+<title>Dewdrop — Local-first task widget for Windows</title>
+<style>
+@keyframes check {
+  0%,15%,100% {stroke-dashoffset:1;opacity:0}
+  16% {opacity:1}
+  32%,85% {stroke-dashoffset:0;opacity:1}
+  94% {stroke-dashoffset:0;opacity:0}
+}
+@keyframes strike {
+  0%,30%,100% {transform:scaleX(0)}
+  50%,85% {transform:scaleX(1)}
+}
+@media (prefers-reduced-motion:no-preference) {
+  .tick {animation:check 6s ease-in-out infinite}
+  .strike {transform-origin:146px 155px;animation:strike 6s ease-in-out infinite}
+}
+</style>
+<rect width="490" height="266" rx="22" fill="#f6f4eb"/>
+<g transform="translate(23 19) scale(0.78)" fill="none">
+  <defs>
+    <linearGradient id="dewdrop-primary-grad" x1="14" y1="6" x2="50" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#76A396" />
+      <stop offset="50%" stop-color="#467A6B" />
+      <stop offset="100%" stop-color="#29473F" />
+    </linearGradient>
+    <mask id="dewdrop-check-mask">
+      <rect width="64" height="64" fill="white" />
+      <path
+        d="M21.5 39.5L28.8 46.8L43 32.2"
+        stroke="black"
+        stroke-width="5.8"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      />
+    </mask>
+  </defs>
+  <path
+    d="M32 4C32 4 54 27 54 40.5C54 51.8 44.15 60 32 60C19.85 60 10 51.8 10 40.5C10 27 32 4 32 4Z"
+    fill="url(#dewdrop-primary-grad)"
+    mask="url(#dewdrop-check-mask)"
+  />
+</g>
+<g font-family="Arial, sans-serif">
+<text x="83" y="56" font-weight="bold" font-size="33" fill="#193b34">Dewdrop</text>
+<path d="M438 54l19-19m-17 0h17v17" stroke="#365f54" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="32" y="92" font-size="23" fill="#365f54">Local-first task widget for Windows</text>
+<rect x="78" y="120" width="334" height="70" rx="20" fill="#fffef9" stroke="#c6d3c2" stroke-width="2"/>
+<circle cx="115" cy="155" r="15" stroke="#467a6b" stroke-width="2.5" fill="none"/>
+<path class="tick" d="M107 155l6 6 11-13" stroke="#365f54" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" pathLength="1" stroke-dasharray="1 1"/>
+<text x="146" y="162" font-size="21" fill="#365f54">Review PR</text>
+<path class="strike" d="M146 155h105" stroke="#365f54" stroke-width="2"/>
+<rect x="288" y="137" width="102" height="36" rx="18" fill="#f9e6d9"/>
+<text x="339" y="162" font-size="19" fill="#994529" text-anchor="middle">9 AM</text>
+<text x="245" y="236" text-anchor="middle" font-size="21" fill="#365f54" xml:space="preserve">Tauri   ·   Rust   ·   React   ·   SQLite</text>
+</g></svg>
