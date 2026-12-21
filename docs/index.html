@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#2563eb">
+<link rel="icon" href="icon.svg"><title>MXC OS · Mohit’s interactive projects</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<header>
+  <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M2 9 13 3 24 9 13 15Z M2 15 13 21 24 15" fill="#2563eb" stroke="#2563eb" stroke-width="2" stroke-linejoin="round"/></svg>
+  <b>MXC OS</b><span class="muted">/</span><a href="https://github.com/MohitXCode">MohitXCode</a>
+  <button id="theme" aria-label="Switch color theme" title="Switch color theme"></button>
+  <time id="clock"></time>
+</header>
+<svg class="waves" viewBox="0 0 1000 440" preserveAspectRatio="none" aria-hidden="true"></svg>
+<main>
+<nav aria-label="Apps">
+  <a href="#dewdrop"><img src="dewdrop.svg" alt="">Dewdrop</a>
+  <a href="#moxi"><img src="moxi.svg" alt="">Moxi<span id="playing" hidden>♫</span></a>
+  <a href="#kairokey"><img src="kairokey.svg" alt="">KairoKey</a>
+</nav>
+<div class="stage">
+<section id="dewdrop" aria-label="Dewdrop">
+  <div class="heading"><h1>Today</h1><span id="count"></span><progress id="progress" aria-label="Tasks completed"></progress></div>
+  <ul id="tasks"></ul>
+  <form id="add"><input id="task" maxlength="90" autocomplete="off" required placeholder="Add a task…" aria-label="New task"><button class="blue">Add</button></form>
+  <div class="foot"><button id="timer">▷ Start focus</button><output id="remaining">25:00</output><button id="reset" aria-label="Reset timer" title="Reset timer">↺</button></div>
+</section>
+<section id="moxi" aria-label="Moxi" hidden>
+  <div class="notch">
+    <div class="song"><div id="cover"></div><div><h1 id="track"></h1><span>MXC · Focus mix</span></div><div class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div></div>
+    <audio id="audio" preload="metadata" loop></audio>
+    <input type="range" id="seek" aria-label="Track position" min="0" max="100" value="0" step="0.1">
+    <div class="controls"><button id="prev" aria-label="Previous track"></button><button id="play" aria-label="Play"></button><button id="next" aria-label="Next track"></button></div>
+  </div>
+  <div class="heading"><h2>Focus loops</h2><span class="muted">Original audio</span></div>
+  <div id="tracks"></div><span role="status" id="soundStatus"></span>
+</section>
+<section id="kairokey" aria-label="KairoKey" hidden>
+  <div class="heading"><h1>Typing practice</h1><button id="change">Next snippet →</button></div>
+  <div id="prompt" aria-label="Code to type"></div>
+  <input id="typing" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" aria-label="Type the code" placeholder="Start typing here…">
+  <div class="stats"><div>WPM<strong id="speed">0</strong></div><div>Accuracy<strong id="accuracy">—</strong></div><div>Per-key timing<div id="chart"></div></div></div>
+  <div class="foot"><button id="retry">↺ Retry</button><span id="feedback" role="status">Type the line above.</span></div>
+</section>
+<div class="caption"><span id="hint"></span><a id="source" target="_blank" rel="noopener">Source code ↗</a></div>
+</div>
+</main>
+<footer>MXC OS <span>·</span> Interactive demos <span>·</span> <a href="https://mohitxcode.space/">Portfolio ↗</a></footer>
+</body>
+</html>

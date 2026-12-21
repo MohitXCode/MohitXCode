@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 28 28"><g color="#15803d">
+<rect width="28" height="28" rx="8" fill="#f0fdf4"/>
+<path fill="currentColor" d="M14 3Q5 13 6 18a8.2 8.2 0 0 0 16 0Q23 13 14 3"/>
+<path class="tick" d="M10 16l3 3 5-6" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/></g>
+</svg>
