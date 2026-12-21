@@ -1,4 +1,4 @@
-name: Refresh contribution graph
+name: Refresh GitHub activity
 on:
   schedule:
     - cron: '23 */6 * * *'
@@ -17,13 +17,13 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v6
-      - name: Draw the last 30 days
+      - name: Draw streak and contribution graph
         env:
           GH_TOKEN: ${{ github.token }}
         run: python3 .github/activity.py
       - name: Publish changes
         run: |
-          git add assets/activity.svg
+          git add assets/activity.svg assets/streak.svg
           git diff --cached --quiet && exit 0
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
