@@ -51,68 +51,86 @@ def span(n, end):
     return final if n == 1 else f"{first} – {final}"
 
 
-current, last, best, best_end = streaks(history)
-lifetime = sum(v for _, v in history)
-cards = [(167, lifetime, "Total contributions", f"Since {created:%b %Y}"),
-         (500, current, "Current streak", span(current, last)),
-         (833, best, "Longest streak", span(best, best_end))]
-svg = [f"""<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="200" viewBox="0 0 1000 200">
-<title>{lifetime:,} contributions · Current streak {current} days · Longest streak {best} days</title>
-<style>
-@media (prefers-reduced-motion:no-preference) {{
-  .arc {{animation:draw 1.6s ease-out}}
-  @keyframes draw {{from {{stroke-dasharray:0 1}} to {{stroke-dasharray:1 1}}}}
-}}
-</style>
-<rect width="1000" height="200" rx="22" fill="#f6f4eb"/>
-<path d="M333 40V160 M667 40V160" stroke="#c6d3c2" stroke-width="1.5"/>
-<path class="arc" d="M453 84 A47 47 0 0 1 547 84" pathLength="1" fill="none" stroke="#ce714b" stroke-width="4" stroke-linecap="round"/>
-<path d="M445 91H555" stroke="#779989" stroke-width="3" stroke-linecap="round"/>
-<g font-family="Arial, sans-serif" text-anchor="middle">"""]
-for x, value, label, detail in cards:
-    size = 38 if x == 500 and value >= 100 else 48
-    color = "#994529" if x == 500 else "#193b34"
-    svg.append(f"""<text x="{x}" y="82" font-size="{size}" font-weight="bold" fill="#193b34">{value:,}</text>
-<text x="{x}" y="128" font-size="24" font-weight="bold" fill="{color}">{label}</text>
-<text x="{x}" y="161" font-size="19" fill="#365f54">{detail}</text>""")
-svg.append("</g></svg>")
-Path("assets/streak.svg").write_text("\n".join(svg) + "\n", encoding="utf8")
+def text(x, y, label, size=21, serif=False, anchor="middle"):
+    font = 'font-family="Georgia, Times New Roman, serif" letter-spacing="-2"' if serif else ''
+    return f'<text x="{x}" y="{y}" font-size="{size}" text-anchor="{anchor}" {font}>{label}</text>'
 
-days = history[-30:]
-total = sum(v for _, v in days)
-peak = max(v for _, v in days)
-step = next(n * 10**p for p in range(8) for n in (1, 2, 3, 4, 5, 6, 8) if n * 10**p * 2 >= peak)
-points = [(76 + i * 30, 214 - 122 * v / (2 * step)) for i, (_, v) in enumerate(days)]
-line = "M" + " ".join(f"{x},{y:.2f}" for x, y in points)
-svg = [f"""<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="274" viewBox="0 0 1000 274">
-<title>{total} contributions in 30 days ending {days[-1][0]}</title>
+
+def render(name, title, height, art):
+    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="{height}" viewBox="0 0 1000 {height}">
+<title>{title}</title>
 <defs>
-  <linearGradient id="sage" x2="0" y2="1">
-    <stop stop-color="#779989" stop-opacity=".55"/>
-    <stop offset="1" stop-color="#779989" stop-opacity=".08"/>
-  </linearGradient>
+  <clipPath id="edge"><rect width="1000" height="{height}" rx="26"/></clipPath>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+    <path d="M0 24V0H24" fill="none" stroke="#b8caf5" stroke-width="1.2" opacity=".56"/>
+  </pattern>
+  <filter id="paper" x="-20%" y="-30%" width="140%" height="170%">
+    <feDropShadow dx="0" dy="7" stdDeviation="6" flood-opacity=".11"/>
+    <feDropShadow dx="0" dy="2" stdDeviation="1" flood-opacity=".09"/>
+  </filter>
 </defs>
 <style>
 @media (prefers-reduced-motion:no-preference) {{
-  .trace {{animation:draw 1.6s ease-out}}
-  @keyframes draw {{from {{stroke-dasharray:0 1}} to {{stroke-dasharray:1 1}}}}
+  @keyframes trace {{from {{stroke-dasharray:0 1}} to {{stroke-dasharray:1 1}}}}
+  .pen {{animation:trace 1.7s ease-out}}
 }}
 </style>
-<rect width="1000" height="274" rx="22" fill="#f6f4eb"/>
-<g font-family="Arial, sans-serif" font-size="19" fill="#365f54">
-<text x="32" y="49" font-size="26" font-weight="bold" fill="#193b34">{total:,} contributions</text>
-<text x="966" y="48" text-anchor="end">Last 30 days</text>"""]
+<g clip-path="url(#edge)" font-family="Arial, sans-serif" fill="#030302">
+<rect width="1000" height="{height}" fill="#fff3e7"/>
+{art}
+</g></svg>
+"""
+    Path(f"assets/{name}.svg").write_text(svg, encoding="utf8")
+
+
+current, last, best, best_end = streaks(history)
+total = sum(v for _, v in history)
+heading = """<path d="M40 54L352 46L348 69L42 75Z" fill="#fde99b"/>"""
+heading += text(40, 67, "GitHub activity", 49, True, "start")
+heading += """<path d="M368 45l13-21m-4 30 24-8m-24 19 17 7" fill="none" stroke="#ff4500" stroke-width="4" stroke-linecap="round"/>"""
+notes = [
+    (185, -2, "#9bd8a9", "Total contributions", total, f"Since {created:%b %Y}"),
+    (500, 1, "#fde99b", "Current streak", current, span(current, last)),
+    (815, -1, "#b8caf5", "Longest streak", best, span(best, best_end)),
+]
+for x, angle, color, label, value, detail in notes:
+    number = f"{value:,}" if x == 185 else f"{value} day" + ("s" if value != 1 else "")
+    heading += f"""
+<g transform="translate({x} 112) rotate({angle} 0 90)">
+  <rect x="-140" width="280" height="178" rx="5" fill="{color}" filter="url(#paper)"/>
+  <path d="M-54-12l10 1 5-3 89 1-3 5 4 6-4 8 3 8-103 1 4-7-4-6 4-6Z" transform="rotate({-angle*3})" fill="white" opacity=".68"/>
+  {text(0, 54, label, 23)}
+  {text(0, 116, number, 58 if len(number) < 8 else 46, True)}
+  {text(0, 153, detail, 19)}
+</g>"""
+render("streak", f"{total} contributions, current streak {current} days, longest streak {best} days", 326, heading)
+
+days = history[-30:]
+peak = max(v for _, v in days)
+step = next(k * 10**p for p in range(8) for k in (1, 2, 3, 4, 5, 6, 8) if k * 2 * 10**p >= peak)
+points = [(94 + 29*i, 251 - 140*v/(2*step)) for i, (_, v) in enumerate(days)]
+line = "M" + " ".join(f"{x},{y:.2f}" for x, y in points)
+recent = sum(v for _, v in days)
+chart = f"""
+<rect x="24" y="22" width="952" height="282" rx="16" fill="white" filter="url(#paper)"/>
+<rect x="24" y="22" width="952" height="282" rx="16" fill="url(#grid)"/>
+<path d="M47 56l279-6-3 23-273 4Z" fill="#9bd8a9"/>
+{text(50, 71, f'{recent:,} contributions', 39, True, 'start')}
+<g transform="translate(741 36) rotate(2)">
+  <rect width="207" height="43" rx="21" fill="#030302"/>
+  <g fill="white">{text(104, 29, 'Last 30 days', 22)}</g>
+</g>"""
 for i in range(3):
-    y = 214 - 61*i
-    svg.append(f'<path d="M76 {y}H946" stroke="#c6d3c2"/><text x="60" y="{y+6}" text-anchor="end">{i*step}</text>')
+    y = 251 - 70*i
+    chart += f'<path d="M94 {y}H935" stroke="#858582" stroke-dasharray="4 5"/>'
+    chart += text(79, y+7, i*step, 19, anchor="end")
 for i in (0, 6, 12, 18, 24, 29):
     d = days[i][0]
-    svg.append(f'<text x="{points[i][0]}" y="250" text-anchor="middle">{d:%b} {d.day}</text>')
-svg.append(f'<path d="{line} V214 H76Z" fill="url(#sage)"/>')
-svg.append(f'<path class="trace" d="{line}" pathLength="1" stroke="#365f54" stroke-width="3.5" stroke-linejoin="round" fill="none"/>')
-for i, (x, y) in enumerate(points):
-    d, v = days[i]
-    r, color = (6, "#ce714b") if i == 29 else (3, "#365f54")
-    svg.append(f'<circle cx="{x}" cy="{y:.2f}" r="{r}" fill="{color}"><title>{d} · {v}</title></circle>')
-svg.append("</g></svg>")
-Path("assets/activity.svg").write_text("\n".join(svg) + "\n", encoding="utf8")
+    chart += text(points[i][0], 285, f"{d:%b} {d.day}", 19)
+chart += f"""
+<path d="{line}V251H94Z" fill="#b8caf5" opacity=".6"/>
+<path class="pen" d="{line}" pathLength="1" fill="none" stroke="#030302" stroke-width="3.5" stroke-linejoin="round"/>"""
+for (x, y), (d, v) in zip(points, days):
+    chart += f'<circle cx="{x}" cy="{y:.2f}" r="3.5"><title>{d} · {v}</title></circle>'
+chart += f'<circle cx="{x}" cy="{y:.2f}" r="8" fill="#ff4500" stroke="white" stroke-width="2"/>'
+render("activity", f"{recent} contributions in 30 days ending {days[-1][0]}", 328, chart)
