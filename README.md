@@ -1,32 +1,21 @@
-<div align="center">
+<a href="https://mohitxcode.space/"><img src="./assets/hills.svg" width="100%" alt="Hi, I’m Mohit. Full-stack developer." /></a>
 
-<h1>Hi, I'm Mohit 👋</h1>
+I build local-first Windows apps. I like figuring out how much I can fit into a keyboard shortcut or a few pixels at the top of the screen.
 
-<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExY3Zya2FwYTJ3dWQ2dmRsYXhpN2t3Znl4MnJ6bGZkcGNnMTMybWVkYyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/H03PuVdwREB21ANkLX/giphy.gif" width="180" />
+### Selected work
 
-<p>
-Full Stack Developer building real-world projects and exploring new technologies.<br/>
-I enjoy creating applications, solving problems, and sharing my journey as <b>MohitXCode</b>.
-</p>
+<img src="https://raw.githubusercontent.com/MohitXCode/Dewdrop/main/assets/brand/logo.svg" width="24" align="absmiddle" alt="" /> **[Dewdrop](https://github.com/MohitXCode/Dewdrop)** · Desktop task widget
 
-<a href="https://mohitxcode.space/">
-  <img src="https://img.shields.io/badge/mohitxcode.space-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-</a>
+Press <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>A</kbd> in any app, type a task like “Review PR tomorrow at 9am” and get back to work. Dewdrop parses the date and stores your tasks locally.
 
-<br/><br/>
+`Tauri` `Rust` `React` `SQLite`  ·  [Try the beta ↗](https://mohitxcode.github.io/Dewdrop/)
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MohitXCode)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohitxcode/)
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/_MohitXCode_)
-[![LeetCode](https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=leetcode&logoColor=FFA116)](https://leetcode.com/u/mohitxcode/)
-[![Dev.to](https://img.shields.io/badge/Dev.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/mohitxcode)
+<img src="https://raw.githubusercontent.com/MohitXCode/moxi/main/assets/branding/moxi-mark.svg" width="24" align="absmiddle" alt="" /> **[Moxi](https://github.com/MohitXCode/moxi)** · Dynamic notch for Windows
 
-<br/><br/>
+Hover at the top of the screen to skip a track, find something you copied, or drop files on a temporary shelf. The notch folds away when you’re done.
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=MohitXCode&theme=dark&hide_border=true&stroke=58A6FF&ring=58A6FF&fire=58A6FF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E" alt="GitHub Streak" />
+`C#` `.NET` `WPF` `Win32`  ·  [Roadmap ↗](https://github.com/MohitXCode/moxi/blob/main/ROADMAP.md)
 
-<br/>
+---
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=MohitXCode&theme=react-dark&hide_border=true&color=58A6FF&line=58A6FF&point=FFFFFF&area=true&area_color=58A6FF" alt="Contribution Graph" width="95%"/>
-
-</div>
+[Portfolio](https://mohitxcode.space/)  ·  [LinkedIn](https://www.linkedin.com/in/mohitxcode/)  ·  [X](https://x.com/_MohitXCode_)  ·  [DEV](https://dev.to/mohitxcode)  ·  [LeetCode](https://leetcode.com/u/mohitxcode/)
