@@ -20,7 +20,13 @@ I build Windows apps and web tools. I like working on the details you notice whe
 
 [Inspect the typing engine](https://github.com/MohitXCode/KairoKey/blob/master/lib/typing/keystroke-engine.ts)  ·  [See how I test scoring](https://github.com/MohitXCode/KairoKey/blob/master/lib/typing/__tests__/wpm-engine.test.ts)
 
----
+<p align="center">
+  <img src="./assets/streak.svg" width="100%" alt="GitHub activity — total contributions, current streak and longest streak" />
+</p>
+
+<p align="center">
+  <img src="./assets/activity.svg" width="100%" alt="Line graph of daily GitHub contributions over the last 30 days" />
+</p>
 
 <p align="center">
   <strong>Find me online</strong><br/>
