@@ -17,11 +17,11 @@ I learn by building web apps and desktop tools, then share what I learn through 
 
 **Selected work**
 
-**[KairoKey](https://github.com/MohitXCode/KairoKey)**  A typing trainer that shows [which keys slow you down](https://github.com/MohitXCode/KairoKey/blob/master/lib/typing/keystroke-engine.ts).
-
-**[Dewdrop](https://github.com/MohitXCode/Dewdrop)**  Local tasks and a [focus timer](https://github.com/MohitXCode/Dewdrop/blob/main/docs/focus-mode.md) that keeps running as you switch views.
-
-**[Moxi](https://github.com/MohitXCode/moxi)**  Media controls and [opt-in clipboard history](https://github.com/MohitXCode/moxi/blob/main/tests/Moxi.UnitTests/ClipboardHistoryTests.cs) kept in memory.
+<p>
+  <a href="https://github.com/MohitXCode/Dewdrop"><picture><source media="(max-width: 640px)" srcset="./assets/work/dewdrop-small.svg" /><img src="./assets/work/dewdrop.svg" alt="Dewdrop — Local-first tasks and a focus timer (Rust · React)" /></picture></a>
+  <a href="https://github.com/MohitXCode/moxi"><picture><source media="(max-width: 640px)" srcset="./assets/work/moxi-small.svg" /><img src="./assets/work/moxi.svg" alt="Moxi — Media controls and clipboard history (C# · .NET)" /></picture></a>
+  <a href="https://github.com/MohitXCode/KairoKey"><picture><source media="(max-width: 640px)" srcset="./assets/work/kairokey-small.svg" /><img src="./assets/work/kairokey.svg" alt="KairoKey — Typing practice with per-key timing (TypeScript)" /></picture></a>
+</p>
 
 <p>
   <img src="./assets/streak.svg" width="640" alt="Total GitHub contributions, current streak and longest streak" /><br/>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="184" height="124" viewBox="0 0 184 124">
+<title>Moxi — Media controls and clipboard history</title>
+<style>@media (prefers-reduced-motion:no-preference){@keyframes sound{50%{transform:scaleY(.35)}} .bar{animation:sound 1.8s ease-in-out infinite}}</style>
+<g font-family="Inter, Arial, sans-serif" fill="#0a0a0a">
+<rect x=".5" y=".5" width="183" height="123" rx="12" fill="white" stroke="#e5e5e5"/>
+<g transform="translate(13 11)" color="#6d28d9">
+<rect width="28" height="28" rx="8" fill="#f5f3ff"/>
+<g transform="translate(14 14)" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path class="bar" style="animation-delay:-0.0s" d="M-8 -3v6"/><path class="bar" style="animation-delay:-0.33s" d="M-4 -6v12"/><path class="bar" style="animation-delay:-0.66s" d="M0 -9v18"/><path class="bar" style="animation-delay:-0.99s" d="M4 -5v10"/><path class="bar" style="animation-delay:-1.32s" d="M8 -3v6"/></g></g>
+<text x="48" y="31" font-size="16" font-weight="600">Moxi</text>
+<path d="M158 28l9-9m-8 0h8v8" fill="none" stroke="#737373" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<g font-size="14" fill="#525252"><text x="14" y="60">Media controls and</text><text x="14" y="78">clipboard history</text></g>
+<circle cx="17" cy="103" r="3" fill="#6d28d9"/>
+<text x="27" y="107" font-size="12" fill="#404040">C# · .NET</text></g>
+</svg>
