@@ -16,6 +16,16 @@ Hover at the top of the screen to skip a track, find something you copied, or dr
 
 `C#` `.NET` `WPF` `Win32`  ·  [Roadmap ↗](https://github.com/MohitXCode/moxi/blob/main/ROADMAP.md)
 
+### GitHub activity
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=MohitXCode&amp;hide_border=true&amp;background=F6F4EB&amp;stroke=C6D3C2&amp;ring=CE714B&amp;fire=CE714B&amp;currStreakNum=193B34&amp;sideNums=193B34&amp;currStreakLabel=994529&amp;sideLabels=365F54&amp;dates=46665A&amp;border_radius=12&amp;disable_animations=true" width="495" alt="GitHub contributions, current streak and longest streak" />
+</p>
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/365f54/MohitXCode" width="663" alt="Daily GitHub contributions over the past year" />
+</p>
+
 ---
 
 [Portfolio](https://mohitxcode.space/)  ·  [LinkedIn](https://www.linkedin.com/in/mohitxcode/)  ·  [X](https://x.com/_MohitXCode_)  ·  [DEV](https://dev.to/mohitxcode)  ·  [LeetCode](https://leetcode.com/u/mohitxcode/)
