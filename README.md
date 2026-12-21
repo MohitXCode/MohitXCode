@@ -1,34 +1,28 @@
-<a href="https://mohitxcode.space/"><img src="./assets/hills.svg" width="100%" alt="Hi, I’m Mohit. Full-stack developer." /></a>
+<a href="https://mohitxcode.space/"><img src="./notebook/cover.svg" width="100%" alt="Hi, I’m Mohit. Full-stack developer. Visit my portfolio." /></a>
 
-I build local-first Windows apps. I like figuring out how much I can fit into a keyboard shortcut or a few pixels at the top of the screen.
+I build Windows apps and web tools. I like working on the details you notice when they go wrong, like a timer that resets when you switch views or a typing test that counts a pause against you.
 
-### Selected work
+<a href="https://github.com/MohitXCode/Dewdrop"><img src="./notebook/Dewdrop.svg" width="100%" alt="Dewdrop — a local-first Windows task widget built with Rust, Tauri, React and SQLite" /></a>
 
-<p align="center">
-  <a href="https://github.com/MohitXCode/Dewdrop"><img src="./assets/dewdrop.svg" width="49%" alt="Dewdrop — local-first Windows task widget built with Tauri, Rust, React and SQLite" /></a>
-  <a href="https://github.com/MohitXCode/moxi"><img src="./assets/moxi.svg" width="49%" alt="Moxi — dynamic Windows notch with media controls, built with C#, .NET, WPF and Win32" /></a>
-</p>
+**One clock across every view.** I keep the focus timer in Rust. React calculates the countdown on screen, so you can switch views without losing your session or asking Rust for an update every second.
 
-<p align="center">
-  <a href="https://mohitxcode.github.io/Dewdrop/">Try Dewdrop beta ↗</a>  ·  <a href="https://github.com/MohitXCode/moxi/blob/main/ROADMAP.md">Moxi roadmap ↗</a>
-</p>
+[Try the beta](https://mohitxcode.github.io/Dewdrop/)  ·  [Read the timer design](https://github.com/MohitXCode/Dewdrop/blob/main/docs/focus-mode.md)  ·  [Browse the Rust code](https://github.com/MohitXCode/Dewdrop/blob/main/src-tauri/src/services/focus_service.rs)
 
-### GitHub activity
+<a href="https://github.com/MohitXCode/moxi"><img src="./notebook/Moxi.svg" width="100%" alt="Moxi — media and clipboard tools for Windows built with C#, .NET, WPF and Win32" /></a>
 
-<p align="center">
-  <img src="./assets/streak.svg" width="100%" alt="GitHub contributions, current streak and longest streak" />
-</p>
+**What should a clipboard forget?** Moxi keeps clipboard history in memory only when you opt in. I wrote tests to check that it skips text marked private by the source app and keeps pinned items when the history fills up.
 
-<p align="center">
-  <img src="./assets/activity.svg" width="100%" alt="Line graph of daily GitHub contributions over the last 30 days" />
-</p>
+[Explore Moxi](https://github.com/MohitXCode/moxi)  ·  [Read the clipboard tests](https://github.com/MohitXCode/moxi/blob/main/tests/Moxi.UnitTests/ClipboardHistoryTests.cs)
+
+<a href="https://github.com/MohitXCode/KairoKey"><img src="./notebook/KairoKey.svg" width="100%" alt="KairoKey — typing practice for developers built with TypeScript, Next.js and Supabase" /></a>
+
+**Where do you slow down?** A words-per-minute score can’t tell you whether punctuation slows you down more than letters. I built a TypeScript engine that measures time between keystrokes and groups mistakes by character type and finger.
+
+[Inspect the typing engine](https://github.com/MohitXCode/KairoKey/blob/master/lib/typing/keystroke-engine.ts)  ·  [See how I test scoring](https://github.com/MohitXCode/KairoKey/blob/master/lib/typing/__tests__/wpm-engine.test.ts)
 
 ---
 
 <p align="center">
-  <a href="https://mohitxcode.space/"><img src="./assets/social/portfolio.svg" width="44" height="44" alt="Portfolio" title="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/mohitxcode/"><img src="./assets/social/linkedin.svg" width="44" height="44" alt="LinkedIn" title="LinkedIn" /></a>
-  <a href="https://x.com/_MohitXCode_"><img src="./assets/social/x.svg" width="44" height="44" alt="X" title="X" /></a>
-  <a href="https://dev.to/mohitxcode"><img src="./assets/social/dev.svg" width="44" height="44" alt="DEV" title="DEV" /></a>
-  <a href="https://leetcode.com/u/mohitxcode/"><img src="./assets/social/leetcode.svg" width="44" height="44" alt="LeetCode" title="LeetCode" /></a>
+  <strong>Find me online</strong><br/>
+  <a href="https://mohitxcode.space/">Portfolio</a>  ·  <a href="https://www.linkedin.com/in/mohitxcode/">LinkedIn</a>  ·  <a href="https://dev.to/mohitxcode">DEV</a>  ·  <a href="https://x.com/_MohitXCode_">X</a>  ·  <a href="https://leetcode.com/u/mohitxcode/">LeetCode</a>
 </p>
