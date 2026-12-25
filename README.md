@@ -46,7 +46,7 @@ I built media controls and an opt-in clipboard history in C# and .NET. Clipboard
 ### GitHub activity
 
 <!-- building:start -->
-<p><img src="./assets/pulse.svg" width="16" height="16" alt="" align="absmiddle" /> <strong>Currently building</strong> · <a href="https://github.com/MohitXCode/Dewdrop">Dewdrop</a> · <a href="https://github.com/MohitXCode/Dewdrop/commit/7dcefba4e8d89ef7a5a5e503191a7bdc26157102" title="2026-12-25T13:17:07Z">Constrain WhatsNewSection media width on 320px…</a> · today</p>
+<p><img src="./assets/pulse.svg" width="16" height="16" alt="" align="absmiddle" /> <strong>Currently building</strong> · <a href="https://github.com/MohitXCode/Dewdrop">Dewdrop</a> · <a href="https://github.com/MohitXCode/Dewdrop/commit/30c99b4720b2dc26f131002be96a3e0338276ac9" title="2026-12-25T16:29:45Z">Split WebGL module eval, skip mobile PMREM,</a> · today</p>
 <!-- building:end -->
 
 <p>
