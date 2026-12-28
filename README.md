@@ -46,7 +46,7 @@ I built media controls and an opt-in clipboard history in C# and .NET. Clipboard
 ### GitHub activity
 
 <!-- building:start -->
-<p><img src="./assets/pulse.svg" width="16" height="16" alt="" align="absmiddle" /> <strong>Currently building</strong> · <a href="https://github.com/MohitXCode/Dewdrop">Dewdrop</a> · <a href="https://github.com/MohitXCode/Dewdrop/commit/1ce305a8fa9a15242142f432455192c1eb2fb585" title="2026-12-28T05:35:06Z">Resolve async scope races between search…</a> · today</p>
+<p><img src="./assets/pulse.svg" width="16" height="16" alt="" align="absmiddle" /> <strong>Currently building</strong> · <a href="https://github.com/MohitXCode/moxi">moxi</a> · <a href="https://github.com/MohitXCode/moxi/commit/df3a5da2f75739c0c962167dcbb3159560719e3f" title="2026-12-28T19:13:56Z">Redesign widget management with accessible…</a> · today</p>
 <!-- building:end -->
 
 <p>
